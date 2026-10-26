@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hero Block with Text</title>
+    <meta name="description" content="An above-the-fold hero block with animated text and a background colour gradient.">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        .hero-block {
+            min-height: 80vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            background: linear-gradient(90deg, #1e1b4b, #0f766e);
+            padding: 2rem;
+        }
+        .slide-in-top {
+            animation: slide-in-top 1s cubic-bezier(0.250, 0.460, 0.450, 0.940) both;
+        }
+        .slide-in-left {
+            animation: slide-in-left 1s cubic-bezier(0.250, 0.460, 0.450, 0.940) both;
+        }
+        @keyframes slide-in-top {
+            0% {
+                transform: translateY(-100px);
+                opacity: 0;
+            }
+            100% {
+                transform: translateY(0);
+                opacity: 1;
+            }
+        }
+        @keyframes slide-in-left {
+            0% {
+                transform: translateX(-100px);
+                opacity: 0;
+            }
+            100% {
+                transform: translateX(0);
+                opacity: 1;
+            }
+        }
+    </style>
+    <!-- Hassan Faisal 80375 -->
+</head>
+
+<body class="bg-slate-900 text-white font-sans">
+
+    <header class="hero-block">
+        <div class="hero-text-container max-w-3xl mx-auto">
+            <h1 class="slide-in-top text-4xl md:text-6xl font-bold mb-4">Building Clean Web Interfaces</h1>
+            <h2 class="slide-in-left text-xl md:text-2xl font-normal text-teal-200 mb-6">Simple HTML5 and TailwindCSS layouts with smooth CSS animations</h2>
+        </div>
+    </header>
+
+    <main class="max-w-2xl mx-auto p-6 text-center">
+        <p><a href="../index.html" class="text-teal-300 underline hover:text-white text-lg">Back to Home page</a></p>
+    </main>
+
+</body>
+</html>

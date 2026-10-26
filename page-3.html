@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sample Web Page with Sections</title>
+    <meta name="description" content="A sample web page with six sections, custom CSS properties, and accessible TailwindCSS colours.">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        :root {
+            --main-heading-color: #1e293b;
+            --accent-border: #0d9488;
+        }
+        .custom-header {
+            border-bottom: 4px solid var(--accent-border);
+        }
+    </style>
+    <!-- Hassan Faisal 80375 -->
+</head>
+
+<body class="bg-slate-100 text-slate-900 font-sans leading-relaxed">
+
+    <header class="max-w-3xl mx-auto p-8 bg-white custom-header">
+        <h1 class="text-3xl font-bold tracking-wide uppercase text-slate-900 mb-2">Web Page with Six Sections</h1>
+        <p class="text-lg italic text-slate-600">Using semantic container tags, TailwindCSS text classes, and accessible colour contrast.</p>
+    </header>
+
+    <main class="max-w-3xl mx-auto">
+
+        <section class="p-8 bg-white text-slate-800">
+            <h2 class="text-2xl font-bold mb-3 text-slate-900">Section One</h2>
+            <p class="text-base leading-relaxed mb-4">
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
+            </p>
+            <p class="text-base leading-relaxed mb-2">
+                Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+            </p>
+        </section>
+
+        <section class="p-8 bg-amber-100 text-stone-900">
+            <h2 class="text-2xl font-serif font-bold mb-3 text-stone-950">Section Two</h2>
+            <p class="text-base font-serif leading-relaxed mb-4">
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
+            </p>
+            <p class="text-base font-serif leading-relaxed mb-2">
+                Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+            </p>
+        </section>
+
+        <section class="p-8 bg-slate-900 text-slate-100">
+            <h2 class="text-2xl font-bold mb-3 text-sky-300">Section Three</h2>
+            <p class="text-base leading-relaxed mb-4">
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
+            </p>
+            <p class="text-base leading-relaxed mb-2">
+                Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+            </p>
+        </section>
+
+        <section class="p-8 bg-emerald-100 text-emerald-950">
+            <h2 class="text-2xl font-bold mb-3 text-emerald-950">Section Four</h2>
+            <p class="text-base leading-relaxed mb-4">
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
+            </p>
+            <p class="text-base leading-relaxed mb-2">
+                Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+            </p>
+        </section>
+
+        <section class="p-8 bg-indigo-100 text-indigo-950">
+            <h2 class="text-2xl font-bold mb-3 text-indigo-950">Section Five</h2>
+            <p class="text-base leading-relaxed mb-4">
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
+            </p>
+            <p class="text-base leading-relaxed mb-2">
+                Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+            </p>
+        </section>
+
+        <section class="p-8 bg-indigo-950 text-white">
+            <h2 class="text-2xl font-bold mb-3 text-amber-300">Section Six</h2>
+            <p class="text-base leading-relaxed mb-4">
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
+            </p>
+            <p class="text-base leading-relaxed mb-6">
+                Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+            </p>
+            <p><a href="../index.html" class="text-amber-300 underline hover:text-white font-semibold">Back to Home page</a></p>
+        </section>
+
+    </main>
+
+    <footer class="max-w-3xl mx-auto p-6 text-center text-sm text-slate-600">
+        <p>Hassan Faisal - Student ID: 80375</p>
+    </footer>
+
+</body>
+</html>
