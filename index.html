@@ -1,65 +1,96 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Hassan Faisal | Home Page</title>
-    <meta name="description" content="Welcome to my website that showcases some of my digital creations and frontend web development exercises.">
-    <link rel="apple-touch-icon" sizes="180x180" href="assets/img/apple-touch-icon.png">
-    <link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicon-32x32.png">
-    <link rel="icon" type="image/png" sizes="16x16" href="assets/img/favicon-16x16.png">
-    <link rel="shortcut icon" href="assets/img/favicon.ico">
-    <script src="https://cdn.tailwindcss.com"></script>
-    <!-- Hassan Faisal 80375 -->
+    <title>Hassan | Front-End-Web-Development Student</title>
+    <meta name="description" content="Hi, I'm Hassan, a computing student in Dorset College Dublin learning front-end web development with HTML, CSS and JavaScript.">
+    
+        <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <style type="text/tailwindcss">
+
+ body {
+    @apply bg-[lightgreen];
+ }
+
+header {
+    @apply pt-8 px-[9%] pb-[42px] md:py-[3%] md:px-[20%];
+}
+
+section {   
+    @apply pt-8 px-[9%] pb-[42px] md:py-[3%] md:px-[20%];
+}
+
+section h2 {   
+    @apply mt-8;
+}
+
+section h3 {   
+    @apply mt-6;
+}
+
+section p {   
+    @apply mb-4;
+}
+
+a {
+    @apply text-[darkgreen];
+}
+
+    </style>
+
+    <link rel="apple-touch-icon" sizes="180x180" href="assets/img/favicons/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicons/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="assets/img/favicons/favicon-16x16.png">
+    <link rel="manifest" href="assets/img/favicons/site.webmanifest">
+
+<!-- Hassan Faisal 80375 -->
 </head>
 
-<body class="bg-slate-100 text-slate-800 font-sans leading-relaxed">
+<body class="font-sans text-gray-900">
 
-    <header class="max-w-3xl mx-auto p-6 bg-slate-900 text-white rounded-b-lg mb-6">
-        <h1 class="text-4xl font-bold tracking-wide mb-2">Welcome</h1>
-        <h2 class="text-2xl font-medium italic text-sky-300 mb-4">Hassan Faisal (80375)</h2>
-        <p class="text-base text-slate-200 mb-4">
-            Hi,This home page links to my HTML and TailwindCSS exercises.
-        </p>
-        <img src="assets/img/frontend-dev.jpg" alt="Frontend developer desk setup" class="w-full rounded-lg shadow-md mt-4">
-    </header>
-            
-    <main class="max-w-3xl mx-auto p-6 bg-white rounded-lg shadow-sm mb-8">
+<header>
 
-        <section class="mb-6">
-            <h3 class="text-xl font-bold uppercase tracking-wider text-slate-900 mb-4">Sample Web Pages</h3>
+<img src="assets/img/computer.jpg" alt="Computer used for web development">
 
-            <p class="mb-3 text-lg">
-                <a href="exercises/page-1.html" class="text-blue-700 underline hover:text-orange-600">The Clockmaker of Old Lahore (Page 1)</a>
-            </p>
-            <p class="mb-3 text-lg">
-                <a href="exercises/page-2.html" class="text-blue-700 underline hover:text-orange-600">Midnight Vinyl Records (Page 2)</a>
-            </p>
-            <p class="mb-3 text-lg">
-                <a href="exercises/page-3.html" class="text-blue-700 underline hover:text-orange-600">Web Page with Six Sections (Page 3)</a>
-            </p>
-            <p class="mb-3 text-lg">
-                <a href="exercises/page-4.html" class="text-blue-700 underline hover:text-orange-600">Elena Rostova Art Gallery (Page 4)</a>
-            </p>
-            <p class="mb-3 text-lg">
-                <a href="exercises/page-5.html" class="text-blue-700 underline hover:text-orange-600">Northern Pakistan Travel Guide (Page 5)</a>
-            </p>
-            <p class="mb-3 text-lg">
-                <a href="exercises/hero-text.html" class="text-blue-700 underline hover:text-orange-600">Hero block with animated text</a>
-            </p>
-            <p class="mb-3 text-lg">
-                <a href="exercises/hero-image.html" class="text-blue-700 underline hover:text-orange-600">Hero block with background image</a>
-            </p>
-            <p class="mb-3 text-lg">
-                <a href="exercises/hero-video.html" class="text-blue-700 underline hover:text-orange-600">Hero block with background video</a>
-            </p>
-        </section>
+<!-- Home page: name, role, short intro and a link to my exercise page -->
 
-    </main>
+    <h1 class="text-4xl font-bold tracking-tight">Hi, I'm Hassan</h1>
+<h2 class="text-2xl font-semibold uppercase tracking-wide">Front-End Web Development Student</h2>
 
-    <footer class="max-w-3xl mx-auto p-6 text-center text-sm text-slate-600">
-        <p>Hassan Faisal - Student ID: 80375</p>
-    </footer>
+</header>
 
+
+ <main>
+ <section>
+    <p class="text-lg leading-relaxed">I created this website to showcase my work as I learn how to build web pages with HTML, CSS and JavaScript.</p>
+
+<p class="italic leading-relaxed">Take a look at my exercise pages below.</p>
+
+   
+    <p><a href="exercises/page-1.html">A Tale of Two Cities</a></p>
+
+    <p><a href="exercises/page-2.html">Purple Rain</a></p>
+
+    <p><a href="exercises/page-3.html">Web Page with Sections</a></p>
+
+    <p><a href="exercises/page-4.html">Vincent van Gogh</a></p>
+    
+    <p><a href="exercises/page-5.html">Ireland's Top Five Visitor Attractions</a></p>
+
+    <p><a href="exercises/hero-text.html">Hero Block with Text</a></p>
+
+    <p><a href="exercises/hero-image.html">Hero Block with Background Image</a></p>
+
+    <p><a href="exercises/hero-video.html">Hero block with background video</a></p>
+
+    <p><a href="exercises/soccer-players.html">The World's Top Three Soccer Players</a></p>
+
+    <p><a href="exercises/laptops.html">Three Top-Selling Laptop Computers</a></p>
+    </section>
+</main>
+    
 </body>
+
 </html>
