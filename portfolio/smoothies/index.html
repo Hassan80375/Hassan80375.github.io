@@ -1,151 +1,228 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
+
+    <!-- Hassan Faisal 80375 -->
+
     <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>index.html</title>
-    <meta name="description" content="Sample web page description goes here.">
 
-	<!-- Preload large image -->
+    <title>Hassan Faisal 80375 | Smooth Smoothies</title>
 
+    <meta name="description" content="Discover Smooth Smoothies, Dublin's delicious smoothie store offering refreshing and healthy alternatives to sugary snacks for busy professionals.">
+
+    <meta name="author" content="Hassan Faisal">
+
+    <!-- Preload hero background image -->
     <link rel="preload" href="assets/img/smoothies-hero-image.jpg" as="image">
 
-	<!-- Stylesheets -->
-    <link rel="stylesheet" href="https://lunevedy.com/assets/2.0/css/lunevedy.min.css" />
-    <link rel="stylesheet" href="assets/css/custom.css" />
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
 
-	<!-- Google Fonts -->
-     <link rel="preconnect" href="https://fonts.googleapis.com">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Neucha&display=swap" rel="stylesheet">
 
+    <!-- CSS Styles -->
+    <style type="text/tailwindcss">
+
+        body {
+            font-family: "Neucha", sans-serif;
+        }
+
+        /* Hero section */
+        .hero {
+            @apply flex min-h-[70vh] w-full items-center justify-center px-8 py-24 text-center text-white;
+            background-image: linear-gradient(rgb(0 0 0 / 0.4), rgb(0 0 0 / 0.4)), url('assets/img/smoothies-hero-image.jpg');
+            background-size: cover;
+            background-position: center;
+        }
+
+        .hero h1 {
+            @apply text-6xl md:text-8xl font-normal;
+        }
+
+        .hero h2 {
+            @apply mt-6 text-2xl md:text-4xl font-normal;
+        }
+
+        /* Introduction section */
+        .deckhead {
+            @apply w-full bg-white px-8 py-16 md:py-24 text-center;
+        }
+
+        .deckhead p {
+            @apply mx-auto max-w-3xl text-2xl md:text-4xl leading-snug text-slate-800;
+        }
+
+        /* Smoothie sections */
+        .split {
+            @apply w-full px-8 py-16 md:px-12 md:py-20;
+        }
+
+        .split-inner {
+            @apply mx-auto grid w-full max-w-6xl grid-cols-1 items-center gap-10 md:grid-cols-2 md:gap-16;
+        }
+
+        .split h2 {
+            @apply text-4xl md:text-6xl font-normal;
+        }
+
+        .split p {
+            @apply mt-5 text-xl md:text-2xl leading-relaxed;
+        }
+
+        .split img {
+            @apply mx-auto block h-auto w-full max-w-md;
+        }
+
+        /* Reverse image position on larger screens */
+        .split-reverse .split-image {
+            @apply md:order-first;
+        }
+
+        /* Typography improvements */
+        header h1,
+        header h2,
+        section h2 {
+            letter-spacing: 2px;
+        }
+
+        section p {
+            letter-spacing: 1px;
+        }
+
+    </style>
+    <!-- End of CSS Styles -->
 
 </head>
 
-
 <body>
 
-    <!-- menu and 'hero block' header -->
+    <!-- Hero Section -->
+    <header class="hero">
+        <div>
+            <h1>Smooth Smoothies</h1>
+            <h2>Where flavour meets goodness.</h2>
+        </div>
+    </header>
 
-    
-<!-- header starts here -->
-<header class="theme-dark hero-bg text-center-desktop text-center-mobile desktop-min-height-90vh">
-
-    <div class="container-text reveal-slide-up-header">
-        <h1 class="text-shadow"> Smooth Smoothies </h1>
-        <h2 class="text-shadow">Where flavour meets goodness.</h2>
-    </div>
-
-    
-
-    <div class="container-media">
-        <img src="assets/img/smoothies-hero-image.jpg" alt="Placeholder image">
-    </div>
-
-    <div class="container-overlay"></div>
-
-</header>
-
-
-
-    <!-- main content with sections -->
     <main>
 
-        <!-- replace these empty sections with your own or delete them. -->
-        
+        <!-- Introduction -->
+        <section class="deckhead">
+            <p>
+                Our world-class smoothies are perfect at any time of the day
+                and offer a delicious alternative to sugary and unhealthy snacks!
+            </p>
+        </section>
 
-	<!-- section starts here -->
+        <!-- Watermelon Smoothie -->
+        <section class="split bg-rose-100 text-rose-950">
+            <div class="split-inner">
 
-    <section class="theme-light section-selector-1 w-820px text-center-desktop text-center-mobile">
+                <div>
+                    <h2>Watermelon Wonder</h2>
 
-        
-        <p class="bigger-desktop bigger-mobile">Our world-class smoothies are great at any time of the day and offer a tasty alternative to sugary and unhealthy snacks!.</p>
+                    <p>
+                        Watermelon is a delicious and refreshing fruit
+                        that's also good for you. It is rich in vitamin C,
+                        vitamin A and healthy plant compounds. Its high
+                        water content makes this smoothie refreshing and
+                        hydrating, making it a perfect choice for a warm day.
+                    </p>
+                </div>
 
+                <div class="split-image">
+                    <img src="assets/img/watermelon.png"
+                         alt="Refreshing Watermelon Wonder smoothie"
+                         loading="lazy">
+                </div>
 
-    </section>
+            </div>
+        </section>
 
-	<!-- section ends here -->
+        <!-- Apple Smoothie -->
+        <section class="split split-reverse bg-green-100 text-green-950">
+            <div class="split-inner">
 
+                <div>
+                    <h2>Apple Delight</h2>
 
-        
+                    <p>
+                        Apples are an excellent source of fibre and vitamin C.
+                        They also contain natural plant compounds called
+                        polyphenols. The fibre in apples supports healthy
+                        digestion and can help maintain healthy cholesterol
+                        levels. Enjoy the naturally sweet and refreshing
+                        taste of our Apple Delight smoothie!
+                    </p>
+                </div>
 
-    <section class="theme-light cols-2-half section-selector-2">
+                <div class="split-image">
+                    <img src="assets/img/apple.png"
+                         alt="Fresh Apple Delight smoothie"
+                         loading="lazy">
+                </div>
 
-        <div class="col-2 col-text">
-            <h2>Watermelon Wonder</h2>
-            <p>Watermelon is a delicious and refreshing fruit that's also good for you. It is high in vitamin C, vitamin A and many healthy plant compounds, but contains only 60 calories per smoothie. And because watermelon has a high water content, this smoothie is hydrating and helps you feel full.</p>
-        </div>
+            </div>
+        </section>
 
-        <div class="col-2 col-visual">
-            <figure>
-                <img src="assets/img/watermelon.png" alt="Placeholder image">
-            </figure>
-        </div>
+        <!-- Blueberry Smoothie -->
+        <section class="split bg-indigo-100 text-indigo-950">
+            <div class="split-inner">
 
-    </section>
+                <div>
+                    <h2>Blueberry Surprise</h2>
 
+                    <p>
+                        One of our best-selling smoothies! Blueberries are
+                        loved for their delicious taste and impressive
+                        nutritional value. They are low in calories and
+                        contain antioxidants that help protect the body
+                        against oxidative stress. Enjoy a burst of flavour
+                        with every sip of our Blueberry Surprise!
+                    </p>
+                </div>
 
-        
+                <div class="split-image">
+                    <img src="assets/img/blueberry.png"
+                         alt="Delicious Blueberry Surprise smoothie"
+                         loading="lazy">
+                </div>
 
-    <section class="theme-light cols-2-half section-selector-3 flex-row-reverse">
+            </div>
+        </section>
 
-        <div class="col-2 col-text">
-            <h2>Apple Delight</h2>
-            <p>Apples are an awesome source of fibre and vitamin C. They also contain polyphenols, which can have numerous health benefits. Apples have been linked to a lower risk of heart disease because they contain soluble fibre that can help lower blood cholesterol. Studies have also shown that eating apples reduces the risk of type 2 diabetes.</p>
-        </div>
+        <!-- Lemon Smoothie -->
+        <section class="split split-reverse bg-yellow-100 text-yellow-950">
+            <div class="split-inner">
 
-        <div class="col-2 col-visual">
-            <figure>
-                <img src="assets/img/apple.png" alt="Placeholder image">
-            </figure>
-        </div>
+                <div>
+                    <h2>Lemon Luxury</h2>
 
-    </section>
+                    <p>
+                        Add some zest to your day with our delicious
+                        Lemon Luxury smoothie! Lemons are rich in vitamin C,
+                        an important antioxidant that supports your immune
+                        system and overall health. With its fresh citrus
+                        flavour, this smoothie is the perfect refreshing
+                        treat whenever you need a little boost!
+                    </p>
+                </div>
 
+                <div class="split-image">
+                    <img src="assets/img/lemon.png"
+                         alt="Refreshing Lemon Luxury smoothie"
+                         loading="lazy">
+                </div>
 
-        
-
-    <section class="theme-light cols-2-half section-selector-4">
-
-        <div class="col-2 col-text">
-            <h2>Blueberry Surprise</h2>
-            <p>LOne of our top sellers. Blueberries are so tasty that many people consider them their favourite fruit. In fact, because they are low in calories and incredibly good for you. Blueberries are often labeled a superfood. Blueberries have the highest antioxidant capacity of all the popular fruits and vegetables..</p>
-        </div>
-
-        <div class="col-2 col-visual">
-            <figure>
-                <img src="assets/img/blueberry.png" alt="Placeholder image">
-            </figure>
-        </div>
-
-    </section>
-
-
-        
-
-    <section class="theme-light cols-2-half section-selector-5 flex-row-reverse">
-
-        <div class="col-2 col-text">
-            <h2>Lemon Luxury</h2>
-            <p>Add zest to your day with our delicious Lemon Luxury smoothie. As a citrus fruit, lemons are high in vitamin C, which is a primary antioxidant that helps reduce your risk of cardiovascular disease and lowers blood pressure. Refreshing and energising - that's our Lemony Luxury smoothie!.</p>
-        </div>
-
-        <div class="col-2 col-visual">
-            <figure>
-                <img src="assets/img/lemon-removebg-preview.png" alt="Placeholder image">
-            </figure>
-        </div>
-
-    </section>
-
+            </div>
+        </section>
 
     </main>
-
-    <!-- footer -->
-    <footer></footer>
-
-    <script src="https://lunevedy.com/assets/js/lunevedy.js"></script>
 
 </body>
 </html>
