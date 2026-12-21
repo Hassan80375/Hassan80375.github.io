@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Hassan | Portfolio | Sample Hero Block Layout 4</title>
+    <title>Hassan Faisal | Portfolio | Sample Hero Block Layout 4</title>
     <meta name="description" content="Gallery of hero block layouts.">
 
     <!-- Preload the hero image so it appears as soon as possible -->
@@ -65,7 +65,7 @@
     }
 
     .hero-split-fill .hero-split-image {
-        @apply absolute inset-0 h-full w-full object-cover;
+        @apply absolute inset-0 h-full w-full object-cover object-bottom;
     }
 
     .hero-min-height {
@@ -213,13 +213,17 @@ header h1 {
     font-weight: 400;
 }
 
+header h2 {
+    font-family: 'Playfair Display', serif;
+    font-weight: 400;
+}
+
     </style>
 
 	<!-- Google Fonts -->
 	<link rel="preconnect" href="https://fonts.googleapis.com">
 	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-	<link href="https://fonts.googleapis.com/css2?family=Playfair+Display&display=swap" rel="stylesheet">
-
+	<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
 
 </head>
 
@@ -229,36 +233,35 @@ header h1 {
         <!-- PASTE the hero block HTML under here -->
 
 <!-- Hero (split) -->
-<header class="hero hero-split-reverse hero-split-fill hero-min-height bg-rose-200">
+<header class="hero hero-split-reverse hero-split-fill hero-min-height bg-[#f7c5cf]">
     <div class="hero-split-grid">
 
         <div class="hero-content">
-            <p class="hero-badge rounded-full font-bold bg-purple-500 text-white">10% off all week</p>
-            <h1 class="text-slate-900 tracking-[-0.050em]">Claire’s Hair
-    </h1>
-            <h2 class="text-slate-700 tracking-[-0.025em]">Our team of stylists offer the latest fashions and techniques.
-    </h2>
+            <span class="hero-badge mb-5 inline-block rounded-full bg-[#7d66c2] px-4 py-1.5 text-sm font-medium text-white">
+                <strong class="font-bold">10%</strong> off all week
+            </span>
+            <h1 class="text-[#092334] tracking-[-0.050em]">Claire’s Hair</h1>
+            <h2 class="text-[#162736] tracking-[-0.025em]">Our team of stylists offer the latest fashions and techniques.</h2>
             <div class="hero-buttons">
-                <a href="#" class="hero-button rounded-lg bg-red-700 text-white hover:bg-red-600">
-                    Book now
-                    <svg class="hero-button-icon hero-icon-nudge-right" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5 21 12m0 0-7.5 7.5M21 12H3"/></svg>
+                <a href="#" class="hero-button hero-button-secondary rounded-md border-[#b5455a] text-[#a63a4f] hover:bg-[#a63a4f]/10">
+                    <span>Our salon</span>
+                    <svg class="hero-button-icon hero-icon-nudge-right" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="m9 18 6-6-6-6"/></svg>
                 </a>
-                <a href="#" class="hero-button hero-button-secondary rounded-lg border-red-700 text-red-700 hover:border-red-600 hover:text-red-600">
-                    Our Salon
-                    <svg class="hero-button-icon hero-icon-nudge-right" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5 21 12m0 0-7.5 7.5M21 12H3"/></svg>
+                <a href="#" class="hero-button rounded-md border-[#a63a4f] bg-[#a63a4f] text-white hover:bg-[#8f2e42]">
+                    <span>Book now</span>
+                    <svg class="hero-button-icon hero-icon-nudge-right" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="m9 18 6-6-6-6"/></svg>
                 </a>
             </div>
         </div>
 
-        <div class="hero-split-media">
-            <img class="hero-split-image" src="assets/img/hair.png" alt="Hair Salon" width="1200" height="900" fetchpriority="high">
+        <div class="hero-split-media self-end">
+            <img class="hero-split-image" src="assets/img/hair.png" alt="Claire's Hair stylist portrait" width="1200" height="900" fetchpriority="high">
         </div>
 
     </div>
 </header>
 
-
-		<!-- =============== Do not remove anything below this line ================= -->
+	
 
 	<main>
 			<section class="w-full px-6 py-16 md:px-12 md:py-24 text-center">
@@ -272,5 +275,4 @@ header h1 {
 	</main>
 
 </body>
-
 </html>
